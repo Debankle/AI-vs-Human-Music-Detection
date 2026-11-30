@@ -1,0 +1,3 @@
+corpus,tracks,auc_within_corpus,auc_trained_on_other_corpora
+aime,6500,0.9748846666666666,0.864367
+sleepyjesse,20000,0.9782969300000001,0.83237536
